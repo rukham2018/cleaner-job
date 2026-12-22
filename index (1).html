@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عامل نظافة | Cleaner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#17211f;--line:#8a9491;--brand:#0f4c43}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121a18;--fg:#eef3f1;--line:#66736f}}
+*{box-sizing:border-box}body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--bg);color:var(--fg);line-height:1.9}
+html[lang=ar] .en,html[lang=en] .ar{display:none}
+header{background:var(--brand);color:#fff;padding:24px 24px 48px}
+.w{max-width:1040px;margin:0 auto}h1{font-size:clamp(34px,7vw,52px);margin:32px 0 8px}
+#lang{display:block;margin-inline-start:auto;background:none;border:1px solid #fff;color:#fff;border-radius:8px;padding:8px 18px;font:inherit;cursor:pointer}
+main{display:flex;flex-wrap:wrap;gap:48px;padding:24px;align-items:flex-start}
+.info{flex:1 1 420px}form{flex:1 1 300px;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:8px}
+h2{font-size:22px;margin:16px 0 8px}
+input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;background:var(--bg);color:var(--fg)}
+form button{min-height:50px;margin-top:12px;border:0;border-radius:8px;background:var(--brand);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+</style></head><body>
+<header><div class="w"><button id="lang" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+<h1><span class="ar">عامل نظافة</span><span class="en">Cleaner</span></h1>
+<p><span class="ar">انضم إلى فريقنا، وساعدنا نحافظ على مطاعمنا نظيفة وجاهزة لضيوفنا.</span><span class="en">Join our team and help keep our restaurants clean and ready for guests.</span></p>
+<p><span class="ar">الرياض | 6 أيام في الأسبوع | من 9 إلى 11 ساعة يومياً</span><span class="en">Riyadh | 6 days a week | 9 to 11 hours a day</span></p></div></header>
+<main class="w"><section class="info">
+<h2><span class="ar">عن الوظيفة</span><span class="en">About the job</span></h2>
+<p><span class="ar">نبحث عن عامل نظافة يهتم بالتفاصيل ويلتزم بمعايير النظافة والسلامة.</span><span class="en">We are looking for a detail-oriented cleaner who follows hygiene and safety standards.</span></p>
+<h2><span class="ar">المهام</span><span class="en">Duties</span></h2>
+<ul><li><span class="ar">تنظيف وتعقيم المطبخ وصالة الطعام ودورات المياه</span><span class="en">Clean and sanitize the kitchen, dining area and restrooms</span></li><li><span class="ar">غسل الأواني والأدوات وترتيبها</span><span class="en">Wash and organize dishes and utensils</span></li><li><span class="ar">التخلص من النفايات بشكل منتظم</span><span class="en">Remove waste regularly</span></li><li><span class="ar">الالتزام بتعليمات الصحة وسلامة الغذاء</span><span class="en">Follow health and food safety instructions</span></li></ul>
+<h2><span class="ar">المتطلبات</span><span class="en">Requirements</span></h2>
+<ul><li><span class="ar">الالتزام بالمواعيد والمظهر النظيف</span><span class="en">Punctual, with a clean appearance</span></li><li><span class="ar">القدرة على الوقوف والعمل لساعات</span><span class="en">Able to stand and work for long hours</span></li><li><span class="ar">شهادة صحية سارية أو الاستعداد لاستخراجها</span><span class="en">Valid health certificate, or willing to get one</span></li><li><span class="ar">خبرة سابقة في المطاعم ميزة إضافية</span><span class="en">Restaurant experience is a plus</span></li></ul>
+</section>
+<form id="form" name="job" method="POST" data-netlify="true" enctype="multipart/form-data"><input type="hidden" name="form-name" value="job"><h2><span class="ar">قدّم على الوظيفة</span><span class="en">Apply for this job</span></h2>
+<label for="n"><span class="ar">الاسم الكامل</span><span class="en">Full name</span></label><input id="n" name="name" type="text" required><label for="p"><span class="ar">رقم الجوال</span><span class="en">Mobile number</span></label><input id="p" name="phone" type="tel" required><label for="c"><span class="ar">المدينة</span><span class="en">City</span></label><input id="c" name="city" type="text" required><label for="cv"><span class="ar">السيرة الذاتية (اختياري)</span><span class="en">CV (optional)</span></label><input id="cv" name="cv" type="file" >
+<button><span class="ar">إرسال الطلب</span><span class="en">Submit application</span></button>
+<small><span class="ar">تُستخدم بياناتك لغرض النظر في طلب التوظيف فقط.</span><span class="en">Your data is used only to review your job application.</span></small></form></main>
+<script>
+const r=document.documentElement;
+document.getElementById('lang').onclick=()=>{const a=r.lang!=='ar';r.lang=a?'ar':'en';r.dir=a?'rtl':'ltr'};
+</script></body></html>
